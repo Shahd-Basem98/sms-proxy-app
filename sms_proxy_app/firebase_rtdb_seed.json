@@ -7,7 +7,7 @@
       "proxyId": "proxy_01",
       "customerName": "الإدارة الرئيسية",
       "allowedPhone": "+967770000001",
-      "assignedUid": "nn4W5XYkgEP66Qfmm32yhUF0jCj2",
+      "assignedUid": "AYRNxdgvOfeND52hgnUKnpAr7fu1",
       "boundDeviceId": "",
       "maxDevices": 1,
       "expiresAt": 1893456000000,
@@ -15,8 +15,8 @@
     }
   },
   "users": {
-    "nn4W5XYkgEP66Qfmm32yhUF0jCj2": {
-      "email": "proxy01@example.com",
+    "AYRNxdgvOfeND52hgnUKnpAr7fu1": {
+      "email": "shahdalmaitami@gmail.com",
       "role": "admin",
       "isAdmin": true,
       "licenseKey": "LIC-PROXY-0001",

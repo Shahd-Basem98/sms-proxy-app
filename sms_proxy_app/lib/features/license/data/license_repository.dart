@@ -9,7 +9,10 @@ import 'license_model.dart';
 class LicenseRepository {
   static const String adminWhatsAppPhone = '+967770000001';
 
-  final FirebaseDatabase _db = FirebaseDatabase.instance;
+  final FirebaseDatabase _db = FirebaseDatabase.instanceFor(
+    app: FirebaseDatabase.instance.app,
+    databaseURL: 'https://sms-proxy-shahd-default-rtdb.firebaseio.com',
+  );
   final FirebaseAuth _auth = FirebaseAuth.instance;
   final GetStorage _box = GetStorage();
   final DeviceService _device;

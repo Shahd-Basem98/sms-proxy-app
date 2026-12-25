@@ -1,5 +1,6 @@
 plugins {
     id("com.android.application")
+    id("org.jetbrains.kotlin.android")
     // START: FlutterFire Configuration
     id("com.google.gms.google-services")
     // END: FlutterFire Configuration
@@ -9,8 +10,13 @@ plugins {
 
 android {
     namespace = "com.example.sms_proxy_app"
-    compileSdk = 37
-    ndkVersion = flutter.ndkVersion
+    compileSdk = 36
+
+    // Skip Flutter's empty CMakeLists.txt trick (no plugins here use native C/C++ code)
+    // to avoid downloading an unused ~1 GB NDK.
+    if (externalNativeBuild.cmake.path?.path?.replace('\\', '/')?.endsWith("flutter_tools/gradle/src/main/scripts/CMakeLists.txt") == true) {
+        externalNativeBuild.cmake.path = null
+    }
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17

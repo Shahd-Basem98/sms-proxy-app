@@ -53,11 +53,11 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIdasdasdasddasdrklTRXRch0OspR5W0QTdasdsalx8',
-    appId: '1:967859530138:android:3445a7dasadasdw4e501e3',
-    messagingSenderId: '967859530138',
-    projectId: 'app-proxy-sms',
-    databaseURL: 'https://proxy-default-rtdb.firebaseio.com',
-    storageBucket: 'app-proxy-sms.firebasestorage.app',
+    apiKey: 'AIzaSyAOfz970v7Z0gh81KDSEqVSJraW_9d5PZQ',
+    appId: '1:839990702295:android:6eefa0b4b72348b3650092',
+    messagingSenderId: '839990702295',
+    projectId: 'sms-proxy-shahd',
+    databaseURL: 'https://sms-proxy-shahd-default-rtdb.firebaseio.com',
+    storageBucket: 'sms-proxy-shahd.firebasestorage.app',
   );
 }

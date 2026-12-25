@@ -5,7 +5,10 @@ import '../../../core/constants/firebase_paths.dart';
 
 class AuthRepository {
   final FirebaseAuth _auth = FirebaseAuth.instance;
-  final FirebaseDatabase _db = FirebaseDatabase.instance;
+  final FirebaseDatabase _db = FirebaseDatabase.instanceFor(
+    app: FirebaseDatabase.instance.app,
+    databaseURL: 'https://sms-proxy-shahd-default-rtdb.firebaseio.com',
+  );
   final GetStorage _box = GetStorage();
 
   User? get currentUser => _auth.currentUser;

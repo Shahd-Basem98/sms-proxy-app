@@ -3,7 +3,10 @@ import '../../../core/constants/firebase_paths.dart';
 import 'sms_message_model.dart';
 
 class GatewayRepository {
-  final FirebaseDatabase _db = FirebaseDatabase.instance;
+  final FirebaseDatabase _db = FirebaseDatabase.instanceFor(
+    app: FirebaseDatabase.instance.app,
+    databaseURL: 'https://sms-proxy-shahd-default-rtdb.firebaseio.com',
+  );
 
   /// Streams newly queued SMS requests for this proxyId.
   Stream<SmsMessageModel> watchQueuedMessages(String proxyId) {

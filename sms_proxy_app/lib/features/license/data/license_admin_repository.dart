@@ -4,7 +4,10 @@ import '../../../core/constants/firebase_paths.dart';
 import 'license_model.dart';
 
 class LicenseAdminRepository {
-  final FirebaseDatabase _db = FirebaseDatabase.instance;
+  final FirebaseDatabase _db = FirebaseDatabase.instanceFor(
+    app: FirebaseDatabase.instance.app,
+    databaseURL: 'https://sms-proxy-shahd-default-rtdb.firebaseio.com',
+  );
 
   Stream<List<DeviceRequestModel>> watchDeviceRequests() {
     return _db.ref(FirebasePaths.deviceRequests).onValue.map((event) {
